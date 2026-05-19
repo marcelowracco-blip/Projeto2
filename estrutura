@@ -1,0 +1,19 @@
+lojão-do-lar/
+│
+├── index.html
+├── produtos.html
+├── contato.html
+├── style.css
+├── script.js
+│
+└── imagem/
+    ├── img-logo.jpeg
+    ├── banner.jpg
+    ├── colchafofinhacasal.jpeg
+    ├── colcha casal infantil.jpeg
+    ├── toalha.jpeg
+    ├── tapete.jpeg
+    ├── colcha solteiro.jpeg
+    ├── colchasolteirofem.jpeg
+    ├── colchasolteiromasc.jpeg
+    └── tapetemarrom.jpeg
